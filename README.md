@@ -1,5 +1,5 @@
 # Horizont
-This capstone project for Duke University’s “AI Product Management” course on Coursera represents my first work in data segmentation and marks my entry into the AI field. I am grateful to my boyfriend for his encouragement, which has given me the confidence to explore my potential more fully.
+This capstone project for Duke University’s “AI Product Management” course on Coursera represents my first work in data segmentation and marks my entry into the AI field. I am grateful to my BEST friend for this encouragement, which has given me the confidence to explore my potential more fully.
 
 ### **Mission**
 In this project you will have an opportunity to apply your new knowledge of the modeling process to develop a machine learning model to solve a simple problem.  You will be provided a small dataset and your task will be to perform the basic steps of the **modeling process to train and evaluate a machine learning model on the dataset**.  Your final deliverable for this project is a short (5 minutes maximum) presentation video **describing your approach to building the model, sharing a brief demo/screenshot of your model, and describing how you have decided to evaluate your final model**. 
